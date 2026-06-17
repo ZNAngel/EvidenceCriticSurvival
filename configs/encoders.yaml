@@ -1,0 +1,14 @@
+uni:
+  model_dir: models/UNI2-h
+  output_dim: 1536
+  image_size: 224
+  batch_size: 1
+  device: auto
+
+qwen:
+  model_dir: models/Qwen3-Embedding-0.6B
+  output_dim: 1024
+  max_length: 512
+  batch_size: 2
+  device: auto
+  instruction: "Encode this pathology ROI description for survival evidence learning."

@@ -1,0 +1,8 @@
+workspace_root: .
+roi_table: data/input/rois.csv
+evidence_table: data/input/evidence.csv
+survival_table: data/input/survival.csv
+critic_scores: data/input/roi_critic_scores.jsonl
+output_dir: data/processed
+quality_flags: [usable]
+max_rois_per_patient: 20

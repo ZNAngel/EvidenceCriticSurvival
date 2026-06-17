@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-critic-survival"
+version = "0.1.0"
+description = "Critic-guided, budget-aware WSI evidence learning for survival prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "EvidenceCriticSurvival contributors"}]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "Pillow>=9.0",
+  "PyYAML>=6.0",
+  "requests>=2.31",
+  "scikit-learn>=1.3",
+  "torch>=2.0",
+]
+
+[project.optional-dependencies]
+encoders = [
+  "timm>=1.0.15",
+  "transformers>=4.51.3",
+  "torchvision>=0.20",
+]
+dev = ["pytest>=7.0", "ruff>=0.6"]
+
+[project.scripts]
+ecs = "evidence_survival.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evidence_survival*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"

@@ -1,0 +1,18 @@
+mode: mock
+strict_api: false
+cache_dir: data/cache/prognosis_critic
+max_retries: 3
+timeout_seconds: 120
+
+network:
+  use_system_proxy: false
+  proxy_url: ""
+  verify_tls: true
+
+llm:
+  provider: openai_compatible
+  base_url: ""
+  api_key: ""
+  model: ""
+  temperature: 0.1
+  max_tokens: 2048

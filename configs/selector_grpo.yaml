@@ -1,0 +1,30 @@
+seed: 42
+device: auto
+epochs: 100
+learning_rate: 0.0001
+weight_decay: 0.0001
+group_size: 6
+min_rois: 2
+max_rois: 6
+clip_epsilon: 0.20
+kl_beta: 0.02
+entropy_beta: 0.01
+gradient_clip: 5.0
+allow_non_scientific_embeddings: false
+prognosis_critic_scores: ""
+
+critic_lookup:
+  exact_only: false
+  min_jaccard: 0.50
+  nearest_neighbors: 3
+
+reward:
+  survival_log_likelihood: 1.0
+  prognosis_critic: 0.20
+  critic_reliability: 0.20
+  diagnostic_value: 0.10
+  coverage: 0.10
+  roi_cost: 0.05
+
+survival_checkpoint: outputs/multimodal_survival/best.pt
+output_dir: outputs/selector_grpo

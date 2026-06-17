@@ -1,0 +1,16 @@
+visual_dim: 1536
+text_dim: 1024
+structured_dim: 10
+spatial_dim: 5
+critic_dim: 8
+hidden_dim: 192
+dropout: 0.20
+critic_attention_prior: 0.75
+time_bins: [0, 12, 24, 36, 60, 120]
+
+modalities:
+  visual: true
+  text: true
+  structured: true
+  spatial: true
+  critic: true
